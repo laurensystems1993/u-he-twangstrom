@@ -62,3 +62,4 @@ Set the low cut before you do anything else. A high-pass around where the kick l
 u-he Twangstrom is developed and sold by u-he. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product names and trademarks belong to their respective owners.
 
 <!-- m:d47bf9d12f -->
+
